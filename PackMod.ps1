@@ -705,7 +705,7 @@ function Update-Mods([string]$prefer) {
             if (Same-Path $script:modList[$i].Path $prefer) { $have = $true; break }
         }
         # A mod that lives outside every ModKit stays on the list. A mod from another version does not.
-        $home = Resolve-Kit $prefer
+        $kitHome = Resolve-Kit $prefer
         if ($name -and -not $have -and -not $home) {
             [void]$script:modList.Add([pscustomobject]@{ Name = $name; Path = $prefer })
             [void]$modBox.Items.Add($name)
