@@ -1,4 +1,6 @@
 Pack Mod
+No bullshit mod packer for BRMK.
+Compared to UE4 packing, this packs EVERY SINGLE FILE inside your mod folder, so assets aren’t ignored such as .brv files
 
 Double-click PackMod.bat.
 
@@ -10,4 +12,4 @@ Double-click PackMod.bat.
 
 The cook is the same ModKit cook the editor uses. It takes a while. Every other file in the mod, including .brv, .brm and .png, goes into that same pak. Uncooked .uasset and .umap files are left out, because the game cannot load them.
 
-Windows and the Brick Rigs ModKit are required. Zip this folder to share the app. Do not put this folder inside the mod, or it will be packed too.
+Windows and the Brick Rigs ModKit are required.
