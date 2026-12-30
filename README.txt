@@ -3,9 +3,9 @@ Pack Mod
 Double-click PackMod.bat.
 
 1. Close the Brick Rigs ModKit if it is open.
-2. Pick the mod folder (the one with the .uplugin).
-3. The project box fills in when the mod is inside the ModKit. If it stays empty, pick the folder that contains BrickRigs.uproject.
-4. Optional: pick the game's BrickRigs\Mods folder. The packed mod is copied there.
+2. The ModKit list fills in by itself. If more than one version is installed, pick the one you want.
+3. Pick the mod. Mods in that ModKit are listed. Browse if yours is somewhere else.
+4. The game Mods folder fills in when Brick Rigs is installed through Steam. Clear it to skip copying into the game.
 5. Press Pack. Leave "Cook first" checked.
 
 The cook is the same ModKit cook the editor uses. It takes a while. Every other file in the mod, including .brv, .brm and .png, goes into that same pak. Uncooked .uasset and .umap files are left out, because the game cannot load them.
