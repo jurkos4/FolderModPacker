@@ -1,6 +1,7 @@
 Pack Mod
 No bullshit mod packer for BRMK.
 Compared to UE4 packing, this packs EVERY SINGLE FILE inside your mod folder, so assets aren’t ignored such as .brv files
+Auto installs the mod into your live game.
 
 Double-click PackMod.bat.
 
